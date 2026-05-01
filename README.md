@@ -12,7 +12,7 @@
 - futebool
 
 
-<img src="[https://br.pinterest.com/pin/589056826270677961](https://i.pinimg.com/1200x/2c/d4/bf/2cd4bf5ecab68fe13291ed5c33cd096b.jpg)" />
+<img src="https://i.pinimg.com/1200x/2c/d4/bf/2cd4bf5ecab68fe13291ed5c33cd096b.jpg" />
 
 
 **🧰 Current stack**  
